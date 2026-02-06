@@ -1,0 +1,6 @@
+/out/
+/dist/
+/db/*.csv
+*.class
+*.swp
+.vscode/
